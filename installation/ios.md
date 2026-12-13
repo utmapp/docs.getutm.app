@@ -45,6 +45,14 @@ If your device runs [TrollStore][11] (limited to certain devices on an older fir
 {: .note }
 You cannot install the normal IPA (UTM.ipa) because it includes the `dynamic-codesigning` entitlements which TrollStore does not support.
 
+### BeamIPA (macOS & Windows)
+
+[BeamIPA][13] supports signing and installing `UTM.ipa` / `UTM-SE.ipa` onto iPhone and iPad from macOS or Windows 10/11 (free personal Developer App certificates supported; pair with AltJIT or [StikDebug][10] for JIT):
+
+1. Install [BeamIPA][13] on macOS or Windows
+2. Open [Install UTM in BeamIPA](https://beamipa.app/install?repo=utmapp/UTM) or drop `UTM.ipa` / `UTM-SE.ipa`
+3. Sign and install to your device
+
 ### Other Methods
 
 There are many "cloud" signing services do **not** work with UTM because they use the wrong kind of signing certificate. If you get a crash or a black screen while trying to start a VM, it is likely that your signing certificate was invalid.
@@ -85,3 +93,4 @@ UTM requires AppSync Unified which can be found on [Karen's Repo][8]. You need t
   [10]: https://apps.apple.com/us/app/stikdebug/id6744045754
   [11]: https://github.com/opa334/TrollStore
   [12]: https://docs.sidestore.io
+  [13]: https://beamipa.app
